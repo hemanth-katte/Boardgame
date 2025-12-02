@@ -1,15 +1,16 @@
 pipeline {
     agent any
     
-    tools {
-        jdk 'jdk17'
-        maven 'maven3'
+    tools{
+        jdk 'java17'
+        maven 'maven9'
     }
-    
-    stages {   
+
+    stages {
+        
         stage('Compile') {
             steps {
-            sh 'mvn compile'
+                sh 'mvn compile'
             }
         }
         
